@@ -1,0 +1,12 @@
+/Users/pallavipraveen/Documents/Level-3/Assignments/SocialMediaBackend/bin/Release/net9.0/publish/SocialMediaBackend
+/Users/pallavipraveen/Documents/Level-3/Assignments/SocialMediaBackend/bin/Release/net9.0/publish/appsettings.Development.json
+/Users/pallavipraveen/Documents/Level-3/Assignments/SocialMediaBackend/bin/Release/net9.0/publish/appsettings.json
+/Users/pallavipraveen/Documents/Level-3/Assignments/SocialMediaBackend/bin/Release/net9.0/publish/SocialMediaBackend.dll
+/Users/pallavipraveen/Documents/Level-3/Assignments/SocialMediaBackend/bin/Release/net9.0/publish/SocialMediaBackend.deps.json
+/Users/pallavipraveen/Documents/Level-3/Assignments/SocialMediaBackend/bin/Release/net9.0/publish/SocialMediaBackend.runtimeconfig.json
+/Users/pallavipraveen/Documents/Level-3/Assignments/SocialMediaBackend/bin/Release/net9.0/publish/SocialMediaBackend.pdb
+/Users/pallavipraveen/Documents/Level-3/Assignments/SocialMediaBackend/bin/Release/net9.0/publish/Microsoft.AspNetCore.OpenApi.dll
+/Users/pallavipraveen/Documents/Level-3/Assignments/SocialMediaBackend/bin/Release/net9.0/publish/Microsoft.OpenApi.dll
+/Users/pallavipraveen/Documents/Level-3/Assignments/SocialMediaBackend/bin/Release/net9.0/publish/Swashbuckle.AspNetCore.Swagger.dll
+/Users/pallavipraveen/Documents/Level-3/Assignments/SocialMediaBackend/bin/Release/net9.0/publish/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/pallavipraveen/Documents/Level-3/Assignments/SocialMediaBackend/bin/Release/net9.0/publish/Swashbuckle.AspNetCore.SwaggerUI.dll
