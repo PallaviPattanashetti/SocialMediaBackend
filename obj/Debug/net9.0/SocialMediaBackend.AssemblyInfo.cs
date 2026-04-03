@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SocialMediaBackend")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+03500f0bf25bae19e1b4b80f0568b7ddfdcd5654")]
 [assembly: System.Reflection.AssemblyProductAttribute("SocialMediaBackend")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SocialMediaBackend")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
